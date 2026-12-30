@@ -313,15 +313,23 @@ html.nos,html.nos body{overflow:hidden}
 <section class="sec" id="work" style="padding-top:0">
   <div class="wrap">
     <h2 class="t">Selected projects</h2>
-    <p class="sub">Tap a project to open it. Both have something you can play with.</p>
+    <p class="sub">A couple of things I've been building across full-stack development and interactive experiences.</p>
     <div class="pgrid">
-      <div class="pc pc1" role="button" tabindex="0" data-open="p1" aria-label="Open Lost in Random">
-        <div class="art" aria-hidden="true"><span class="orb" style="--x:10%;--y:14%;--s:90px;--c:#ffd84d;--t:6s;--dx:30px;--dy:40px;--dl:-1s"></span><span class="orb" style="--x:70%;--y:10%;--s:60px;--c:#ff7ad9;--t:7s;--dx:-30px;--dy:50px;--dl:-3s"></span><span class="orb" style="--x:40%;--y:38%;--s:120px;--c:#9fb0ff;--t:8s;--dx:40px;--dy:-30px;--dl:-2s"></span><span class="orb" style="--x:82%;--y:44%;--s:80px;--c:#ffd84d;--t:5.5s;--dx:-40px;--dy:30px;--dl:-4s"></span><span class="orb" style="--x:18%;--y:58%;--s:56px;--c:#7de3ff;--t:6.5s;--dx:30px;--dy:-40px;--dl:-5s"></span><span class="orb" style="--x:60%;--y:66%;--s:70px;--c:#ff7ad9;--t:7.5s;--dx:-20px;--dy:-40px;--dl:-2s"></span><span class="orb" style="--x:30%;--y:22%;--s:44px;--c:#ffffff;--t:5s;--dx:20px;--dy:30px;--dl:-3s"></span><span class="orb" style="--x:88%;--y:18%;--s:40px;--c:#7de3ff;--t:6s;--dx:-30px;--dy:40px;--dl:-1s"></span></div>
-        <div class="pcb"><span class="tag">Browser game</span><h3>Lost in Random</h3><p>Worlds, player accounts and leaderboards, all running in the browser.</p><span class="opn">Open project <i>↗</i></span></div>
+      <div class="pc pc1" role="button" tabindex="0" data-open="p1" aria-label="Open Digi-Timeline">
+        <div class="art" aria-hidden="true">
+          <span class="orb" style="--x:10%;--y:14%;--s:90px;--c:#d1a66b;--t:6s;--dx:30px;--dy:40px;--dl:-1s"></span>
+          <span class="orb" style="--x:70%;--y:10%;--s:60px;--c:#8eaa91;--t:7s;--dx:-30px;--dy:50px;--dl:-3s"></span>
+          <span class="orb" style="--x:40%;--y:38%;--s:120px;--c:#e6c98c;--t:8s;--dx:40px;--dy:-30px;--dl:-2s"></span>
+          <span class="orb" style="--x:82%;--y:44%;--s:80px;--c:#b7a5c8;--t:5.5s;--dx:-40px;--dy:30px;--dl:-4s"></span>
+          <span class="orb" style="--x:18%;--y:58%;--s:56px;--c:#9bb9bd;--t:6.5s;--dx:30px;--dy:-40px;--dl:-5s"></span>
+          <span class="orb" style="--x:60%;--y:66%;--s:70px;--c:#d1a66b;--t:7.5s;--dx:-20px;--dy:-40px;--dl:-2s"></span>
+          <span class="orb" style="--x:30%;--y:22%;--s:44px;--c:#fff1d6;--t:5s;--dx:20px;--dy:30px;--dl:-3s"></span>
+        </div>
+        <div class="pcb"><span class="tag">Productivity platform</span><h3>Digi-Timeline</h3><p>A unified workspace that brings activity, tasks and deadlines into one timeline.</p><span class="opn">Open project <i>↗</i></span></div>
       </div>
-      <div class="pc pc2" role="button" tabindex="0" data-open="p2" aria-label="Open Quantum Edge">
+      <div class="pc pc2" role="button" tabindex="0" data-open="p2" aria-label="Open Subway Runner AI">
         <div class="art art2" aria-hidden="true"><svg viewBox="0 0 400 260"><g class="ln" stroke="#9fa8ff" stroke-opacity=".6" stroke-width="1.5" fill="none" stroke-dasharray="5 7"><path d="M70 80L190 40L330 90"/><path d="M70 80L130 190"/><path d="M190 40L130 190"/><path d="M190 40L280 200"/><path d="M330 90L280 200"/><path d="M130 190L280 200"/><path d="M70 80L280 200"/></g><g class="nd"><circle cx="70" cy="80" r="11"/><circle class="y" cx="190" cy="40" r="11"/><circle cx="330" cy="90" r="11"/><circle class="y" cx="130" cy="190" r="11"/><circle cx="280" cy="200" r="11"/></g></svg></div>
-        <div class="pcb"><span class="tag">Quantum computing</span><h3>Quantum Edge</h3><p>Choosing the best portfolio with QUBO and the QAOA algorithm.</p><span class="opn">Open project <i>↗</i></span></div>
+        <div class="pcb"><span class="tag">3D browser game</span><h3>Subway Runner AI</h3><p>An interactive 3D runner with a voice assistant built into the experience.</p><span class="opn">Open project <i>↗</i></span></div>
       </div>
     </div>
   </div>
@@ -329,39 +337,56 @@ html.nos,html.nos body{overflow:hidden}
 
 <template id="t-p1"><div class="mgrid">
   <div>
-    <span class="tag mi" style="--i:0">Browser game</span>
-    <h3 class="mh mi" style="--i:1" id="mt">Lost in Random</h3>
-    <p class="mp mi" style="--i:2">A quantum-themed browser game with more than eight worlds. Players can sign up, save their progress and compete on leaderboards.</p>
-    <ul class="feat mi" style="--i:3"><li>8+ themed worlds to play through</li><li>Player accounts and saved progress with MongoDB</li><li>Leaderboards to compare scores</li><li>Plain JavaScript front end with an Express backend</li></ul>
-    <div class="mst mi" style="--i:4"><span>JavaScript</span><span>HTML/CSS</span><span>Node.js</span><span>Express</span><span>MongoDB</span></div>
-    <div class="mlk mi" style="--i:5"><a class="btn" href="https://github.com/aditigupta-dot/lost-in-random" target="_blank" rel="noopener">View on GitHub</a></div>
+    <span class="tag mi" style="--i:0">Full-stack productivity platform</span>
+    <h3 class="mh mi" style="--i:1" id="mt">Digi-Timeline</h3>
+    <p class="mp mi" style="--i:2">A personal productivity dashboard designed to bring scattered digital activity into one organized timeline. It connects services such as GitHub, Gmail, Google Calendar and Google Classroom, while providing a central place to manage tasks and projects.</p>
+    <ul class="feat mi" style="--i:3">
+      <li>Unified timeline for connected account activity and updates</li>
+      <li>Task and project management with deadlines and notifications</li>
+      <li>OAuth-based integrations and JWT authentication</li>
+      <li>Backend built with Spring Boot, PostgreSQL and Flyway</li>
+      <li>React dashboard with analytics and settings</li>
+    </ul>
+    <div class="mst mi" style="--i:4"><span>Java 21</span><span>Spring Boot</span><span>React</span><span>Vite</span><span>PostgreSQL</span><span>JWT</span><span>OAuth 2.0</span></div>
+    <div class="mlk mi" style="--i:5"><a class="btn" href="https://github.com/aditigupta-dot/Digi-timeline" target="_blank" rel="noopener">View on GitHub</a></div>
   </div>
   <div class="mi" style="--i:3">
     <div class="demo">
-      <div class="hud"><span>Score <b id="gs">0</b></span><span id="gt">20s</span></div>
-      <div class="gwrap"><canvas id="gc" aria-label="Orb Rush mini-game"></canvas><div class="gov" id="gov"><div id="gob"><b>Orb Rush</b><span>A tiny taste of the game. Pop the glowing orbs for 20 seconds. Tap to start.</span></div></div></div>
-      <div class="lb"><small>Your best runs this session</small><ol id="glb"><li class="e">Play a round to set a score</li></ol></div>
+      <div class="hud"><span>Digi-Timeline</span><b>Activity overview</b></div>
+      <div style="padding:18px;display:grid;gap:12px">
+        <div style="display:flex;align-items:center;gap:10px"><span style="width:9px;height:9px;border-radius:50%;background:#8eaa91"></span><span>GitHub activity</span><small style="margin-left:auto">Today</small></div>
+        <div style="height:1px;background:rgba(120,120,120,.2)"></div>
+        <div style="display:flex;align-items:center;gap:10px"><span style="width:9px;height:9px;border-radius:50%;background:#d1a66b"></span><span>Upcoming deadlines</span><small style="margin-left:auto">This week</small></div>
+        <div style="height:1px;background:rgba(120,120,120,.2)"></div>
+        <div style="display:flex;align-items:center;gap:10px"><span style="width:9px;height:9px;border-radius:50%;background:#9bb9bd"></span><span>Tasks and projects</span><small style="margin-left:auto">In progress</small></div>
+      </div>
+      <small class="note2">Conceptual preview of the platform's unified workspace.</small>
     </div>
   </div>
 </div></template>
 
 <template id="t-p2"><div class="mgrid">
   <div>
-    <span class="tag mi" style="--i:0">Quantum computing</span>
-    <h3 class="mh mi" style="--i:1" id="mt">Quantum Edge</h3>
-    <p class="mp mi" style="--i:2">An exploration of portfolio optimization. The choice of which assets to hold is written as a QUBO problem and solved with the QAOA algorithm in Qiskit.</p>
-    <ul class="feat mi" style="--i:3"><li>Turns portfolio selection into a QUBO formulation</li><li>Solves it with QAOA using Qiskit</li><li>NumPy and Pandas for the data work</li></ul>
-    <div class="mst mi" style="--i:4"><span>Python</span><span>Qiskit</span><span>NumPy</span><span>Pandas</span></div>
-    <div class="mlk mi" style="--i:5"><a class="btn" href="https://github.com/aditigupta-dot/Quantum-Edge" target="_blank" rel="noopener">View on GitHub</a></div>
+    <span class="tag mi" style="--i:0">Interactive 3D experience</span>
+    <h3 class="mh mi" style="--i:1" id="mt">Subway Runner AI</h3>
+    <p class="mp mi" style="--i:2">A browser-based 3D runner built around an immersive running experience, with a voice assistant designed to make interaction more natural.</p>
+    <ul class="feat mi" style="--i:3">
+      <li>3D game environment using React Three Fiber</li>
+      <li>Interactive runner experience built with React</li>
+      <li>Voice assistant integration powered by a separate Express server</li>
+      <li>Web deployment with a hosted voice service</li>
+    </ul>
+    <div class="mst mi" style="--i:4"><span>React</span><span>Vite</span><span>Three.js</span><span>React Three Fiber</span><span>Express</span><span>JavaScript</span></div>
+    <div class="mlk mi" style="--i:5"><a class="btn" href="https://github.com/aditigupta-dot/subway-runner-ai" target="_blank" rel="noopener">View on GitHub</a><a class="btn" href="https://subway-runner-ai.vercel.app/" target="_blank" rel="noopener">Live demo</a></div>
   </div>
   <div class="mi" style="--i:3">
     <div class="demo">
-      <div class="assets" id="assets"><span>A</span><span>B</span><span>C</span><span>D</span></div>
-      <div class="hist" id="hist" aria-hidden="true"></div>
-      <div class="hlab"><span>0000</span><span>every possible portfolio</span><span>1111</span></div>
-      <div class="ctl"><label>Layers <b id="pv">3</b><input type="range" min="1" max="5" value="3" id="pr" aria-label="Optimizer layers"></label><button class="run" id="qrun">Run optimizer</button></div>
-      <p class="res" id="qres">Each bar is one way to pick assets A to D. Run the optimizer and watch the best one rise.</p>
-      <small class="note2">Illustration of the idea, not real output from the project.</small>
+      <div class="hud"><span>Subway Runner AI</span><b>3D runner</b></div>
+      <div style="padding:18px;text-align:center">
+        <div style="font-size:42px;line-height:1.4">🏃‍♀️　🚇　✨</div>
+        <p style="margin:8px 0">Run. Dodge. Explore.</p>
+        <small>Voice-assisted interactive gameplay</small>
+      </div>
     </div>
   </div>
 </div></template>
